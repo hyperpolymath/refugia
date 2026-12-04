@@ -109,6 +109,6 @@ jobs:
         with:
           fetch-depth: 0
       - name: TruffleHog Secret Scan
-        uses: trufflesecurity/trufflehog@122c692c254920eb381692f0f321409fd82f47c2  # main
+        uses: trufflesecurity/trufflehog@85e305900fddb2c124ffb7134556943e841b3751  # main
         with:
           extra_args: --only-verified --fail
